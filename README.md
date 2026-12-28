@@ -11,7 +11,8 @@ X-Plane plugin for the Delta Virtual Airlines and Air France Virtual ACARS clien
 | **X-Plane** | X-Plane 12 (12.05 or later), 11 (11.20 or later) or 10 (10.48 or later, 64-bit) |
 | **Windows** | 64-bit |
 | **macOS** | 10.15 (Catalina) or later, on Intel or Apple Silicon |
-| **ACARS client** | Runs on Windows. If X-Plane is on a Mac, you need the client on a Windows PC on the same network |
+| **Linux** | Ubuntu 20.04 or later, or an equivalent distribution, on a 64-bit Intel or AMD processor |
+| **ACARS client** | Runs on Windows. If X-Plane is on a Mac or Linux computer, you need the client on a Windows PC on the same network |
 
 ## Install
 
@@ -21,7 +22,7 @@ X-Plane plugin for the Delta Virtual Airlines and Air France Virtual ACARS clien
 4. Move the new `GVA_ACARS` folder into `plugins`.
 5. On a Mac, follow the steps below before you start X-Plane.
 
-The same download works on Windows and macOS. When you are done, the files should look like this:
+The same download works on Windows, macOS and Linux. When you are done, the files should look like this:
 
 ```
 X-Plane/
@@ -29,6 +30,7 @@ X-Plane/
     plugins/
       GVA_ACARS/
         64/
+          lin.xpl
           mac.xpl
           win.xpl
 ```
@@ -51,7 +53,7 @@ Only do this for a copy that you downloaded from this page.
 
 **On the same PC:** start X-Plane, then ACARS. No setup is needed.
 
-**On a different computer:** in the ACARS client, open **ACARS Configuration** and find **Simulator Settings**. In **Host Name**, enter the name or IP address of the computer running X-Plane. Both computers need to be on the same network. If Windows or macOS asks whether X-Plane may accept incoming connections, allow it. The plugin uses TCP port 15560.
+**On a different computer:** in the ACARS client, open **ACARS Configuration** and find **Simulator Settings**. In **Host Name**, enter the name or IP address of the computer running X-Plane. Both computers need to be on the same network. If your computer asks whether X-Plane may accept incoming connections, allow it. On Linux, you may need to allow the port in your firewall yourself. The plugin uses TCP port 15560.
 
 Do not forward this port on your router or open it to the internet.
 
@@ -71,7 +73,7 @@ Do not forward this port on your router or open it to the internet.
 
 Contact your airline's ACARS support team. Include:
 
-- your X-Plane version, and whether you use Windows or macOS
+- your X-Plane version, and whether you use Windows, macOS or Linux
 - the plugin version
 - your `Log.txt` file
 
